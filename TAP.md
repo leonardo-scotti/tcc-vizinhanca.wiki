@@ -91,7 +91,7 @@ Além disso, o sistema contribuirá para melhorar o clima interno do condomínio
 | :--: | :-----: |
 | [Leonardo Scotti](https://github.com/leonardo-scotti) | Back-end |
 | [Roger Ribeiro](https://github.com/rgrrb) | Front-end |
-| [Fábio Teixeira](https://github.com/giovana-lua) | DBA |
+| [Giovana Barbosa](https://github.com/giovana-lua) | DBA |
 | [Breno Machado](https://github.com/brenex920) | Mobile |
 
 ## 3.4 Responsabilidades
