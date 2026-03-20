@@ -179,20 +179,20 @@ Quantidade total projeto/membro = (20 * 13) = 260 horas
 Custo = Horas total projeto * valor/hora
 
 Back-end
-    Custo = 120 * 13,00 = R$ 1.560,00
+    Custo = 260 * 13,00 = R$ 3.380,00
 
 Front-end 
-    Custo = 120 * 11,00 = R$ 1.320,00
+    Custo = 260 * 11,00 = R$ 2.860,00
 
 DBA
-    Custo = 120 * 14,00 = R$ 1.680,00
+    Custo = 260 * 14,00 = R$ 3.640,00
 
 Mobile
-    Custo = 120 * 13,00 = R$ 1.560,00
+    Custo = 260 * 13,00 = R$ 3.380,00
 
-Custo Mão de Obra = R$ 6.120,00
+Custo Mão de Obra = R$ 13.260,00
 ```
-O custo total de Mão de Obra do projeto será de **R$ 6.120,00**, porém, ainda não é o custo total. Além da mão de obra, existem os custos com licenças.
+O custo total de Mão de Obra do projeto será de **R$ 13.260,00**, porém, ainda não é o custo total. Além da mão de obra, existem os custos com licenças.
 
 | Licença | Valor |
 | :-----: | :---: |
@@ -205,7 +205,7 @@ O custo total de Mão de Obra do projeto será de **R$ 6.120,00**, porém, ainda
 | GitHub | - |
 | Total | R$ 525,00 | 
 
-Com todos os custos do projeto levantados, temos que o custo total - contemplando: mão de obra e licenças - é de: **R$ 6.645,00**
+Com todos os custos do projeto levantados, temos que o custo total - contemplando: mão de obra e licenças - é de: **R$ 13.785,00**
 
 ---
 
