@@ -120,11 +120,6 @@ Cada um da equipe tem suas responsabilidades baseadas em sua área de atuação 
 | Criação | Planejamento, desenvolvimento, teste e revisão. Processo se repete em loop |
 | Evolução | Transferência de conhecimento e melhoria contínua. Vem logo após a etapa de criação e também se repete em loop |
 
-## 4.2 Cronograma
-Decidimos por não definir um conograma muito detalhado, pois como estamos trabalhando remotamente sabemos que diversos problemas podem vir acontecer e com isso decidimos seguir o calendário da matéria de Desenho com os entregáveis dentro de cada uma das 4 *milestones* do projeto. Os períodos dos entregáveis foram colocamos no tópico abaixo, sendo que nesse tópico colocaremos o que será entregue em cada uma dessas *releases*.
-
-**Release 1**: artefatos base para entendimento e aprofundamento do tema a ser trabalhado, detalhamento da metodologia a ser utilizada, modelagem dos processos e algumas outras documentações extras como por exemplo as atas de reunião.<br>
-
 ## 4.3 Planejamento de Recursos
 **Release 1**
 
