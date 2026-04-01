@@ -137,7 +137,7 @@ Cada um da equipe tem suas responsabilidades baseadas em sua área de atuação 
 
 | Papel | Data de início | Data final | Esforço |
 | :---: | :------------: | :--------: | :-----: |
-| Mobile | 29/09/2020 | 26/10/2020 | 100% |
+| Mobile | 29/09/2020 | 26/10/2026 | 100% |
 
 **Release 4**
 
